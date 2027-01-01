@@ -32,11 +32,11 @@ Proposed and implemented changes will be discussed using our [GitHub Discussions
 
 - **[SVD-WG013](SVD-WG013.md) (repeats)**<br>
   suggests to establish the procedures used to interpret two formats for describing repeats, and proposes which of these formats should be used in future descriptions.<br>
-  **Status: open.** Opened December 7th, 2026. Closed February 7th, 2027.
+  **Status: open.** Opened December 7th, 2026. Closing February 28th, 2027.
 
 - **[SVD-WG012](SVD-WG012.md) (nucleotides)**<br>
   suggests to correct the errors on the Standards page of the HGVS [Nomenclature recommendations](https://hgvs-nomenclature.org/background/standards/).<br>
-  **Status: open.** Opened December 7th, 2026. Closed February 7th, 2027.
+  **Status: open.** Opened December 7th, 2026. Closing February 28th, 2027.
 
 ### Closed
 
