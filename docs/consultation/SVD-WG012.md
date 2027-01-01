@@ -8,7 +8,7 @@
 !!! note "Status: open"
 
     Proposal SVD-WG012 opened for Community Consultation on December 7th, 2026,
-    closing on February 7th, 2027.  
+    closing on February 28th, 2027.  
     Please vote for the proposal and provide feedback on the associated
     [GitHub discussion](https://github.com/HGVSnomenclature/hgvs-nomenclature/discussions/290).
 <!-- Since [no major objections were
